@@ -3,7 +3,7 @@
   "date": "2026-11-29",
   "slot": "card",
   "approved": true,
-  "status": "pending",
+  "status": "posted",
   "issue": "🍀 오늘의 행운 카드 — 쉼표운 (정미일 · 영하권 일요일)",
   "sources": [
     "scripts/ganji.py",
@@ -22,6 +22,9 @@
       "card_1.png"
     ]
   },
-  "result": {},
-  "publish_at": "2026-11-29T19:00:00+09:00"
+  "result": {
+    "instagram": "18197530258404043"
+  },
+  "publish_at": "2026-11-29T19:00:00+09:00",
+  "posted_at": "2026-11-29T19:01:24.768069+09:00"
 }
