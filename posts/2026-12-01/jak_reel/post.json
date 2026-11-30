@@ -1,0 +1,35 @@
+{
+  "account": "jak",
+  "date": "2026-12-01",
+  "slot": "reel",
+  "approved": true,
+  "status": "pending",
+  "issue": "숫자 고백: 올해 하루 평균 4,180보 + 강풍·미세먼지로 걷기 미룸 → 6천 보 3일 + 만보기 (jak_lunch)",
+  "sources": [
+    "https://news.tf.co.kr/read/livingculture/2395173.htm",
+    "https://m.news.nate.com/view/20261201n00034"
+  ],
+  "reel": {
+    "hook": "하루 평균\n*몇 보* 걸어?",
+    "count": {
+      "to": 4180,
+      "suffix": "보",
+      "label": "올해 하루 평균 걸음"
+    },
+    "pain": "바람에 미세먼지까지\n퇴근 걷기 미뤘어",
+    "tips_title": "그래서 3일만 해보기로 함",
+    "tips": [
+      "계단 2층만",
+      "환승은 걷기",
+      "걸음 수 확인"
+    ],
+    "item": "만보기",
+    "item_sub": "리뷰부터 봐두는 중",
+    "cta": "골라둔 *만보기*는\n프로필 링크에",
+    "caption": "12월엔 하루 몇 걸음 걷고 계세요?\n📌 저장해두고 3일만 해보세요.\n\n골라둔 만보기는 프로필 링크에 있어요.\n\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n#작심삼일 #걷기 #만보기 #12월 #연말결산",
+    "video": "reel.mp4",
+    "template": "stack"
+  },
+  "result": {},
+  "publish_at": "2026-12-01T19:30:00+09:00"
+}
