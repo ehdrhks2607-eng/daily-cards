@@ -1,0 +1,35 @@
+{
+  "account": "jak",
+  "date": "2026-12-02",
+  "slot": "reel",
+  "approved": true,
+  "status": "pending",
+  "issue": "돈 고백: 올해 아침 커피값 103만 5천 원 + 아침 3도에 또 카페 줄 → 데워 가기 3일 + 미니 전기포트 (jak_lunch)",
+  "sources": [
+    "https://biz.sbs.co.kr/article/20000350136",
+    "https://www.news1.kr/society/weather-disaster/6371242"
+  ],
+  "reel": {
+    "hook": "올해 커피값\n*얼마* 나왔어?",
+    "count": {
+      "to": 103,
+      "suffix": "만 원",
+      "label": "올해 아침 커피값(약)"
+    },
+    "pain": "아침 3도라 손 시려서\n또 카페 줄 섰어",
+    "tips_title": "그래서 3일만 해보기로 함",
+    "tips": [
+      "텀블러 꺼내두기",
+      "물부터 한 잔",
+      "카페는 금요일"
+    ],
+    "item": "전기포트",
+    "item_sub": "비교하다 두 개로 줄여둠",
+    "cta": "골라둔 *전기포트*는\n프로필 링크에",
+    "caption": "추운 아침, 따뜻한 한 잔은 어디서 챙기세요?\n같이 할 친구를 태그해 주세요.\n\n골라둔 전기포트는 프로필 링크에 있어요.\n\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n#작심삼일 #커피값 #연말결산 #절약 #12월",
+    "video": "reel.mp4",
+    "template": "diary"
+  },
+  "result": {},
+  "publish_at": "2026-12-02T19:30:00+09:00"
+}
