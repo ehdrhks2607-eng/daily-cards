@@ -1,0 +1,35 @@
+{
+  "account": "jak",
+  "date": "2026-12-04",
+  "slot": "reel",
+  "approved": true,
+  "status": "pending",
+  "issue": "돈 고백: 지난 주말 배달 2번 5만 1천 원 + 이번 주말 비 → 금요일 밤 반찬 3칸 담기 3일 + 반찬 용기 (jak_lunch)",
+  "sources": [
+    "https://www.topstarnews.net/news/articleView.html?idxno=16291967",
+    "https://www.gukjenews.com/news/articleView.html?idxno=3771649"
+  ],
+  "reel": {
+    "hook": "주말 배달\n*몇 번* 시켜?",
+    "count": {
+      "to": 51000,
+      "suffix": "원",
+      "label": "지난 주말 배달 2번"
+    },
+    "pain": "이번 주말 비 60mm\n또 앱 열 거 같애",
+    "tips_title": "그래서 3일만 해보기로 함",
+    "tips": [
+      "반찬 3칸 담기",
+      "앱은 홈 끝으로",
+      "냉장고 먼저"
+    ],
+    "item": "반찬 용기",
+    "item_sub": "재질만 비교하는 중",
+    "cta": "골라둔 *반찬 용기*는\n프로필 링크에",
+    "caption": "주말에 비 오면 배달 앱부터 열게 되지 않으세요?\n같이 할 친구를 태그해 주세요.\n\n골라둔 반찬 용기는 프로필 링크에 있어요.\n\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n#작심삼일 #배달비 #반찬만들기 #밀프렙 #주말",
+    "video": "reel.mp4",
+    "template": "diary"
+  },
+  "result": {},
+  "publish_at": "2026-12-04T19:30:00+09:00"
+}

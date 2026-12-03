@@ -1,0 +1,67 @@
+{
+  "account": "jak",
+  "date": "2026-12-04",
+  "slot": "lunch",
+  "approved": true,
+  "status": "pending",
+  "issue": "돈 고백(주말 비 예보): 지난 주말 배달 2번 5만 1천 원 + 이번 주말 최대 60mm 비 → 금요일 밤 반찬 3칸 담기 3일 → 밀프렙 도시락 용기(재질 비교 중, 불만 포인트: 플라스틱 색 밸 수 있음)",
+  "sources": [
+    "https://www.topstarnews.net/news/articleView.html?idxno=16291967",
+    "https://www.gukjenews.com/news/articleView.html?idxno=3771649",
+    "https://link.coupang.com/a/hI4XHUSBd6"
+  ],
+  "threads": {
+    "text": "지난 주말 배달만 2번 시켰어\n합치니까 5만 1천 원\n\n이번 주말엔 비가 최대 60mm 온대\n나갈 일 없으면 또 앱부터 열 거 같애\n\n그래서 오늘 퇴근하고\n주말 반찬 3칸만 미리 담아두는 거\n3일만 해보기로 함\n\n나눠 담을 용기도 찾아봤는데\n플라스틱은 김치 국물 색이 밴다는 얘기가 있더라\n그래서 재질만 비교하는 중, 결제는 아직\n\n3일만 해볼 것\n- 금요일 밤 반찬 3칸 담기\n- 배달 앱은 홈 화면 맨 끝으로\n- 시키고 싶으면 냉장고 먼저 열기\n\n너는 주말에 배달 몇 번 시켜? 숫자만",
+    "comment": "비 오는 주말마다 배달 앱부터 여는 사람은 이거 봐봐\nhttps://link.coupang.com/a/hI4XHUSBd6\n\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+    "video": "../jak_reel/reel.mp4"
+  },
+  "cards": [
+    {
+      "type": "cover",
+      "title": "주말 배달\n또 2번",
+      "sub": "이번 주말엔 비까지 온대"
+    },
+    {
+      "type": "tip",
+      "label": "배달 2번",
+      "title": "지난 주말\n5만 1천 원",
+      "body": "비 오면\n또 앱부터 열 거 같애"
+    },
+    {
+      "type": "tip",
+      "label": "3일만 해볼 것 ①",
+      "title": "금요일 밤\n반찬 3칸 담기",
+      "body": "퇴근하고\n딱 3칸만"
+    },
+    {
+      "type": "tip",
+      "label": "3일만 해볼 것 ②",
+      "title": "배달 앱은\n홈 화면 맨 끝으로",
+      "body": "누르기 전에\n한 번 더 넘기게"
+    },
+    {
+      "type": "tip",
+      "label": "3일만 해볼 것 ③",
+      "title": "시키고 싶으면\n냉장고 먼저",
+      "body": "담아둔 3칸부터\n열어보기"
+    },
+    {
+      "type": "end",
+      "title": "📌 저장해두고\n3일만 해보기",
+      "sub": "골라둔 반찬 용기는\n프로필 링크에"
+    }
+  ],
+  "instagram": {
+    "caption": "비 오는 주말, 배달 앱부터 켜게 되지 않으세요?\n📌 저장해두고 3일만 해보세요.\n\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n#작심삼일 #배달비 #반찬만들기 #밀프렙 #주말",
+    "images": [
+      "card_1.png",
+      "card_2.png",
+      "card_3.png",
+      "card_4.png",
+      "card_5.png",
+      "card_6.png"
+    ]
+  },
+  "result": {},
+  "publish_at": "2026-12-04T12:30:00+09:00"
+}
