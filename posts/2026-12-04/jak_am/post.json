@@ -3,7 +3,7 @@
   "date": "2026-12-04",
   "slot": "am",
   "approved": true,
-  "status": "pending",
+  "status": "posted",
   "issue": "A vs B(ㅁ/ㅉ, 3-Y 연차 남은 개수): 서울 아침 2도·하루 만에 8도 뚝 출근길 → 올해 연차 6개 남음 → 몰아 쓰기 vs 쪼개 쓰기",
   "sources": [
     "https://www.topstarnews.net/news/articleView.html?idxno=16291967",
@@ -13,6 +13,9 @@
     "text": "아침 2도, 어제보다 8도 낮대\n\n패딩 지퍼 끝까지 올리고 걷다가\n문득 올해 연차를 세봤어\n\n6개 남았더라\n올해는 4주도 안 남았는데\n\n몰아서 쉴지 쪼개 쓸지 아직 못 정함\n\n남은 연차, 몰아 쓰기 vs 쪼개 쓰기? ㅁ 아니면 ㅉ",
     "comment": ""
   },
-  "result": {},
-  "publish_at": "2026-12-04T07:30:00+09:00"
+  "result": {
+    "threads": "18126106588913618"
+  },
+  "publish_at": "2026-12-04T07:30:00+09:00",
+  "posted_at": "2026-12-04T07:31:02.292517+09:00"
 }
