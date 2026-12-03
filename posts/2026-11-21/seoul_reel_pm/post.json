@@ -41,5 +41,5 @@
     "reel": "18649915219041152"
   },
   "publish_at": "2026-11-21T21:30:00+09:00",
-  "last_error": "youtube: HTTPSConnectionPool(host='hook.us2.make.com', port=443): Read timed out. (read timeout=60)"
+  "last_error": "youtube: webhook 400: Queue is full."
 }
