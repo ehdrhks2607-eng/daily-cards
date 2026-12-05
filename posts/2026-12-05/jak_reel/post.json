@@ -32,5 +32,5 @@
   },
   "result": {},
   "publish_at": "2026-12-05T20:30:00+09:00",
-  "last_error": "reel: 400 https://graph.instagram.com/v21.0/me: {\"error\":{\"message\":\"Error validating access token: The user has not authorized application 2160922401300032.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Ar4Ijm-T09ZukAGf5BdbaNX\"}}"
+  "last_error": "reel: 400 https://graph.instagram.com/v21.0/me: {\"error\":{\"message\":\"Error validating access token: The user has not authorized application 2160922401300032.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A7NJT9FJZU5F4cs2Q5Tr66g\"}}"
 }
