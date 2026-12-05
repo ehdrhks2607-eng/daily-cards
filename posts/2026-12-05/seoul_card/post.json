@@ -3,7 +3,7 @@
   "date": "2026-12-05",
   "slot": "card",
   "approved": true,
-  "status": "pending",
+  "status": "posted",
   "issue": "🍀 오늘의 행운 카드 — 아늑운 (계축일, 겨울비 토요일)",
   "sources": [
     "scripts/ganji.py"
@@ -21,6 +21,9 @@
     "line2": "따뜻한 차 한 잔이면 마음이 풀려요",
     "character": "reunion"
   },
-  "result": {},
-  "publish_at": "2026-12-05T19:00:00+09:00"
+  "result": {
+    "instagram": "18122451592794144"
+  },
+  "publish_at": "2026-12-05T19:00:00+09:00",
+  "posted_at": "2026-12-05T19:01:15.176860+09:00"
 }
