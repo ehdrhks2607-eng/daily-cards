@@ -3,7 +3,7 @@
   "date": "2026-11-23",
   "slot": "reel",
   "approved": true,
-  "status": "pending",
+  "status": "posted",
   "issue": "💕 오늘의 연애·재회운 릴스 (11/23 신축일)",
   "sources": [
     "scripts/ganji.py"
@@ -38,8 +38,10 @@
     "template": "saju2"
   },
   "result": {
-    "reel": "18045357314837504"
+    "reel": "18045357314837504",
+    "youtube": "sent"
   },
   "publish_at": "2026-11-23T12:30:00+09:00",
-  "last_error": "youtube: webhook 400: Queue is full."
+  "last_error": "youtube: webhook 400: Queue is full.",
+  "posted_at": "2026-12-07T01:30:52.138998+09:00"
 }
