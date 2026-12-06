@@ -1,0 +1,35 @@
+{
+  "account": "jak",
+  "date": "2026-12-07",
+  "slot": "reel",
+  "approved": true,
+  "status": "pending",
+  "issue": "돈 고백: 올해 편의점 생수 23만 원(출근일마다 500ml 한 병) → 물병 하나로 3일 + 대용량 물병 (jak_lunch)",
+  "sources": [
+    "https://m.news.nate.com/view/20261207n00018",
+    "https://link.coupang.com/a/hnLochUvXo"
+  ],
+  "reel": {
+    "hook": "생수값\n*얼마* 썼어?",
+    "count": {
+      "to": 230000,
+      "suffix": "원",
+      "label": "출근일마다 한 병"
+    },
+    "pain": "한 병은 천 원인데\n1년 치는 운동화값",
+    "tips_title": "그래서 3일만 해보기로 함",
+    "tips": [
+      "물병 채우기",
+      "3시 전 반 병",
+      "편의점 패스"
+    ],
+    "item": "대용량 물병",
+    "item_sub": "리뷰 수만 비교 중",
+    "cta": "골라둔 *물병*은\n프로필 링크에",
+    "caption": "매일 천 원씩 나가는 거, 1년 치로 세어 보신 적 있으세요?\n📌 저장해두고 3일만 해보세요.\n\n골라둔 대용량 물병은 프로필 링크에 있어요.\n\n이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n#작심삼일 #물마시기 #지출결산 #절약 #3일챌린지",
+    "video": "reel.mp4",
+    "template": "stack"
+  },
+  "result": {},
+  "publish_at": "2026-12-07T19:30:00+09:00"
+}
