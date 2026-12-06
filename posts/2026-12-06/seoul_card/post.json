@@ -3,7 +3,7 @@
   "date": "2026-12-06",
   "slot": "card",
   "approved": true,
-  "status": "pending",
+  "status": "posted",
   "issue": "🍀 오늘의 행운 카드 — 충전운 (갑인일, 비 오는 일요일)",
   "sources": [],
   "luck_card": {
@@ -19,6 +19,9 @@
       "card_1.png"
     ]
   },
-  "result": {},
-  "publish_at": "2026-12-06T19:00:00+09:00"
+  "result": {
+    "instagram": "18112733384250492"
+  },
+  "publish_at": "2026-12-06T19:00:00+09:00",
+  "posted_at": "2026-12-06T19:01:16.204052+09:00"
 }
