@@ -3,7 +3,7 @@
   "date": "2026-12-07",
   "slot": "card",
   "approved": true,
-  "status": "pending",
+  "status": "posted",
   "issue": "🍀 오늘의 행운 카드 — 순풍운 (을묘일, 대설인데 겨울비 월요일)",
   "sources": [],
   "luck_card": {
@@ -19,6 +19,9 @@
       "card_1.png"
     ]
   },
-  "result": {},
-  "publish_at": "2026-12-07T18:30:00+09:00"
+  "result": {
+    "instagram": "18088066685527560"
+  },
+  "publish_at": "2026-12-07T18:30:00+09:00",
+  "posted_at": "2026-12-07T18:30:57.516742+09:00"
 }
