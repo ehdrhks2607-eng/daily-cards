@@ -33,7 +33,7 @@
           "reel": "20:30"
         },
         "instagram_slot": "lunch",
-        "reel_enabled": true
+        "reel_enabled": false
       },
       "handle": "3_day_hump"
     },
@@ -70,7 +70,7 @@
           "card": "19:00"
         },
         "instagram_slot": null,
-        "reel_enabled": true
+        "reel_enabled": false
       },
       "reel_templates": [
         "saju2"
