@@ -3,7 +3,7 @@
   "date": "2026-12-10",
   "slot": "lunch",
   "approved": true,
-  "status": "pending",
+  "status": "posted",
   "issue": "💕 오늘의 연애·재회운 (12/10 무오일 · 목요일)",
   "sources": [],
   "threads": {
@@ -11,6 +11,10 @@
     "comment": "띠 순위 말고 '내 사주 × MBTI'로 내가 마음을 표현하는 방식이 궁금하다면\n카톡에 \"주제 리포트\"라고 보내 보세요 👇\nhttps://pf.kakao.com/_MrAxeX/chat\n\n사주 × MBTI 맞춤 리포트 · 참고와 재미로 보는 콘텐츠예요",
     "video": "../seoul_reel/reel.mp4"
   },
-  "result": {},
-  "publish_at": "2026-12-10T12:00:00+09:00"
+  "result": {
+    "threads": "18123532655465363",
+    "threads_comment": "18122380274081894"
+  },
+  "publish_at": "2026-12-10T12:00:00+09:00",
+  "posted_at": "2026-12-10T12:15:56.706281+09:00"
 }
