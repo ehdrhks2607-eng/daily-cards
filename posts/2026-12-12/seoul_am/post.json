@@ -3,7 +3,7 @@
   "date": "2026-12-12",
   "slot": "am",
   "approved": true,
-  "status": "pending",
+  "status": "posted",
   "issue": "💰 오늘의 금전운 (12/12 경신일 · 토요일)",
   "sources": [],
   "threads": {
@@ -11,6 +11,10 @@
     "comment": "띠 하나로 보는 오늘 말고, 내 생년월일로 보는 2027년 재물 흐름이 궁금하다면\n카톡에 \"신년운\"이라고 보내 보세요 👇\nhttps://pf.kakao.com/_MrAxeX/chat\n\n사주 × MBTI 맞춤 리포트 · 참고와 재미로 보는 콘텐츠예요",
     "video": "../seoul_reel_am/reel.mp4"
   },
-  "result": {},
-  "publish_at": "2026-12-12T08:30:00+09:00"
+  "result": {
+    "threads": "18133924990889342",
+    "threads_comment": "18441776416194427"
+  },
+  "publish_at": "2026-12-12T08:30:00+09:00",
+  "posted_at": "2026-12-12T08:31:11.942859+09:00"
 }
