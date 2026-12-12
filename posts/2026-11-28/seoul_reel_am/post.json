@@ -3,7 +3,7 @@
   "date": "2026-11-28",
   "slot": "reel_am",
   "approved": true,
-  "status": "pending",
+  "status": "posted",
   "issue": "💰 오늘의 금전운 릴스 (11/28 병오일)",
   "sources": [
     "scripts/ganji.py"
@@ -38,8 +38,10 @@
     "template": "saju2"
   },
   "result": {
-    "reel": "18113621159259739"
+    "reel": "18113621159259739",
+    "youtube": "sent"
   },
   "publish_at": "2026-11-28T09:00:00+09:00",
-  "last_error": "youtube: webhook 400: Queue is full."
+  "last_error": "youtube: webhook 400: Queue is full.",
+  "posted_at": "2026-12-12T22:31:09.808311+09:00"
 }
