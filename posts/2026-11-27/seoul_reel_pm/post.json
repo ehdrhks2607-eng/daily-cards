@@ -3,7 +3,7 @@
   "date": "2026-11-27",
   "slot": "reel_pm",
   "approved": true,
-  "status": "pending",
+  "status": "posted",
   "issue": "🔮 내일의 운세 릴스 (11/28 병오일)",
   "sources": [
     "scripts/ganji.py"
@@ -38,8 +38,10 @@
     "template": "saju2"
   },
   "result": {
-    "reel": "18155968516546706"
+    "reel": "18155968516546706",
+    "youtube": "sent"
   },
   "publish_at": "2026-11-27T21:00:00+09:00",
-  "last_error": "youtube: webhook 400: Queue is full."
+  "last_error": "youtube: webhook 400: Queue is full.",
+  "posted_at": "2026-12-12T16:01:15.075967+09:00"
 }
