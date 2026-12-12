@@ -3,7 +3,7 @@
   "date": "2026-11-29",
   "slot": "reel",
   "approved": true,
-  "status": "pending",
+  "status": "posted",
   "issue": "💕 오늘의 연애·재회운 릴스 (11/29 정미일)",
   "sources": [
     "scripts/ganji.py"
@@ -39,8 +39,10 @@
     "template": "saju2"
   },
   "result": {
-    "reel": "18105243023179087"
+    "reel": "18105243023179087",
+    "youtube": "sent"
   },
   "publish_at": "2026-11-29T13:00:00+09:00",
-  "last_error": "youtube: webhook 400: Queue is full."
+  "last_error": "youtube: webhook 400: Queue is full.",
+  "posted_at": "2026-12-13T01:01:57.675573+09:00"
 }
