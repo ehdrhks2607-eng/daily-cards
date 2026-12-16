@@ -3,7 +3,7 @@
   "date": "2026-12-03",
   "slot": "reel",
   "approved": true,
-  "status": "pending",
+  "status": "posted",
   "issue": "💕 오늘의 연애·재회운 릴스 (12/3 신해일)",
   "sources": [
     "scripts/ganji.py"
@@ -39,8 +39,10 @@
     "template": "saju2"
   },
   "result": {
-    "reel": "18087145391527925"
+    "reel": "18087145391527925",
+    "youtube": "sent"
   },
   "publish_at": "2026-12-03T12:30:00+09:00",
-  "last_error": "youtube: webhook 400: Queue is full."
+  "last_error": "youtube: webhook 400: Queue is full.",
+  "posted_at": "2026-12-16T21:31:04.702287+09:00"
 }
