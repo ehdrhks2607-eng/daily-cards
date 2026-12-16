@@ -3,7 +3,7 @@
   "date": "2026-12-03",
   "slot": "reel_pm",
   "approved": true,
-  "status": "pending",
+  "status": "posted",
   "issue": "🔮 내일의 운세 릴스 (12/4 임자일)",
   "sources": [
     "scripts/ganji.py"
@@ -38,8 +38,10 @@
     "template": "saju2"
   },
   "result": {
-    "reel": "18128521382295098"
+    "reel": "18128521382295098",
+    "youtube": "sent"
   },
   "publish_at": "2026-12-03T21:00:00+09:00",
-  "last_error": "youtube: webhook 400: Queue is full."
+  "last_error": "youtube: webhook 400: Queue is full.",
+  "posted_at": "2026-12-17T07:46:04.578488+09:00"
 }
