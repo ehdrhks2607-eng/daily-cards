@@ -3,7 +3,7 @@
   "date": "2026-12-06",
   "slot": "reel",
   "approved": true,
-  "status": "pending",
+  "status": "posted",
   "issue": "💕 오늘의 연애·재회운 릴스 (12/6 갑인일)",
   "sources": [],
   "reel": {
@@ -37,8 +37,10 @@
     "template": "saju2"
   },
   "result": {
-    "reel": "17897017005618507"
+    "reel": "17897017005618507",
+    "youtube": "sent"
   },
   "publish_at": "2026-12-06T13:00:00+09:00",
-  "last_error": "youtube: webhook 400: Queue is full."
+  "last_error": "youtube: webhook 400: Queue is full.",
+  "posted_at": "2026-12-21T22:31:18.524386+09:00"
 }
