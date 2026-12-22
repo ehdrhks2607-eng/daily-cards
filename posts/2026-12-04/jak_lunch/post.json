@@ -67,5 +67,5 @@
     "threads_comment": "18227965576338033"
   },
   "publish_at": "2026-12-04T12:30:00+09:00",
-  "last_error": "instagram: 400 https://graph.instagram.com/v21.0/me: {\"error\":{\"message\":\"Error validating access token: The user has not authorized application 2160922401300032.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Ab1RPbT0qjhUduZx0e4_-YF\"}}"
+  "last_error": "instagram: 400 https://graph.instagram.com/v21.0/me: {\"error\":{\"message\":\"Error validating access token: The user has not authorized application 2160922401300032.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AA1gHZObyjVK1y3VB0_TD0V\"}}"
 }
