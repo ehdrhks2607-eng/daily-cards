@@ -3,7 +3,7 @@
   "date": "2026-12-23",
   "slot": "am",
   "approved": true,
-  "status": "pending",
+  "status": "posted",
   "issue": "💰 오늘의 금전운 (12/23 신미일 · 수요일)",
   "sources": [],
   "threads": {
@@ -11,6 +11,10 @@
     "comment": "오늘 하루 말고, 내 생년월일로 2027년 돈이 새기 쉬운 달을 알고 싶다면\n카톡에 \"신년운\"이라고 보내 보세요 👇\nhttps://pf.kakao.com/_MrAxeX/chat\n\n사주 × MBTI 맞춤 리포트 · 참고와 재미로 보는 콘텐츠예요",
     "video": "../seoul_reel_am/reel.mp4"
   },
-  "result": {},
-  "publish_at": "2026-12-23T07:00:00+09:00"
+  "result": {
+    "threads": "18037184720914641",
+    "threads_comment": "18135047923846540"
+  },
+  "publish_at": "2026-12-23T07:00:00+09:00",
+  "posted_at": "2026-12-23T07:01:32.735771+09:00"
 }
