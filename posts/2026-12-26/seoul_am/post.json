@@ -3,7 +3,7 @@
   "date": "2026-12-26",
   "slot": "am",
   "approved": true,
-  "status": "pending",
+  "status": "posted",
   "issue": "💰 오늘의 금전운 (12/26 갑술일 · 토요일)",
   "sources": [],
   "threads": {
@@ -11,6 +11,10 @@
     "comment": "구독료처럼 매달 나가는 돈 말고, 내 생년월일로 2027년 열두 달 재물 흐름을 보고 싶다면\n카톡에 \"신년운\"이라고 보내 보세요 👇\nhttps://pf.kakao.com/_MrAxeX/chat\n\n사주 × MBTI 맞춤 리포트 · 참고와 재미로 보는 콘텐츠예요",
     "video": "../seoul_reel_am/reel.mp4"
   },
-  "result": {},
-  "publish_at": "2026-12-26T08:30:00+09:00"
+  "result": {
+    "threads": "17921749554509233",
+    "threads_comment": "17924639076539230"
+  },
+  "publish_at": "2026-12-26T08:30:00+09:00",
+  "posted_at": "2026-12-26T08:31:21.506046+09:00"
 }
