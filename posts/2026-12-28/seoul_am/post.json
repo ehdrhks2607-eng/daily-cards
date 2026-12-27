@@ -3,7 +3,7 @@
   "date": "2026-12-28",
   "slot": "am",
   "approved": true,
-  "status": "pending",
+  "status": "posted",
   "issue": "💰 오늘의 금전운 (12/28 병자일) — 반품·환불",
   "sources": [],
   "threads": {
@@ -11,6 +11,10 @@
     "comment": "반품할 옷 말고, 내 생년월일로 2027년 돈이 들고 나는 흐름을 달마다 보고 싶다면\n카톡에 \"신년운\"이라고 보내 보세요 👇\nhttps://pf.kakao.com/_MrAxeX/chat\n\n사주 × MBTI 맞춤 리포트 · 참고와 재미로 보는 콘텐츠예요",
     "video": "../seoul_reel_am/reel.mp4"
   },
-  "result": {},
-  "publish_at": "2026-12-28T07:00:00+09:00"
+  "result": {
+    "threads": "17971447727981317",
+    "threads_comment": "18184426909391012"
+  },
+  "publish_at": "2026-12-28T07:00:00+09:00",
+  "posted_at": "2026-12-28T07:02:04.774872+09:00"
 }
