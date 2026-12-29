@@ -58,8 +58,8 @@ def main():
             rows[pid] = row
         except Exception as e:
             errors.append(f"{p['date']} {p.get('slot')}: {e}")
-            if "permission" in str(e).lower() or "(#10)" in str(e) or "OAuth" in str(e):
-                break
+            if '"code":190' in str(e) or '"code":10,' in str(e) or "OAuthException" in str(e):
+                break  # 토큰 만료·권한 없음: 나머지도 실패하므로 중단
     CSV.parent.mkdir(exist_ok=True)
     data = sorted(rows.values(), key=lambda r: (r["date"], r["slot"]))
     with open(CSV, "w", encoding="utf-8", newline="") as fh:
