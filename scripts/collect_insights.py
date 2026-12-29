@@ -41,6 +41,8 @@ def main():
         pid = (p.get("result") or {}).get("threads")
         if p.get("status") != "posted" or not pid or not p.get("threads"):
             continue
+        if p["date"] < "2026-11-03":  # 도아도령으로 바뀌기 전 글(지워졌거나 접근 불가)은 건너뜀
+            continue
         pub = datetime.fromisoformat(p.get("publish_at") or p["date"] + "T00:00:00+09:00")
         old = now - pub > timedelta(days=14)
         if old and pid in rows:
