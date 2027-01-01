@@ -16,5 +16,5 @@
   },
   "result": {},
   "publish_at": "2027-01-01T22:30:00+09:00",
-  "last_error": "threads: 400 https://graph.threads.net/v1.0/me: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ALO8YpEU_vjzfEyKOj2ONsi\"}}"
+  "last_error": "threads: 400 https://graph.threads.net/v1.0/me: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AaiqBAYGd1qKtPCGN6YtKHD\"}}"
 }
