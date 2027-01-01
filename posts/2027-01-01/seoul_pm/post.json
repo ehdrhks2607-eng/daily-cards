@@ -15,5 +15,6 @@
     "comment": "무료 리포트 신청하신 분은 카톡으로 정보를 보내주세요 👇\nhttps://pf.kakao.com/_MrAxeX/chat\n\n\"무료 신청\"이라고 보내주시면 양식이 도착해요.\n하루 5분까지 받고, 마감되면 다음 날 다시 열려요.\n사주 × MBTI 맞춤 리포트 · 참고와 재미로 보는 콘텐츠예요"
   },
   "result": {},
-  "publish_at": "2027-01-01T22:30:00+09:00"
+  "publish_at": "2027-01-01T22:30:00+09:00",
+  "last_error": "threads: 400 https://graph.threads.net/v1.0/me: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ALO8YpEU_vjzfEyKOj2ONsi\"}}"
 }
