@@ -1,8 +1,8 @@
 # 도아도령 스레드 조회수 요약
-갱신: 2027-01-01 09:36 KST · 글 174개 · 게시 14일 이내 글은 매일 다시 집계
+갱신: 2027-01-02 09:43 KST · 글 174개 · 게시 14일 이내 글은 매일 다시 집계
 
 ## ⚠️ 수집 오류
-- 2026-12-18 lunch: 400: {"error":{"message":"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.","code":190,"type":"OAuthException","error_subcode":0,"fbtrace_id":"ABjsqsNs2xrWPYGNoDAjVOi"}}
+- 2026-12-19 lunch: 400: {"error":{"message":"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.","code":190,"type":"OAuthException","error_subcode":0,"fbtrace_id":"A09fTQja8y2UjFoMnJYvxpX"}}
 
 ## 주별 평균 (주 시작일)
 | 주 | 글 수 | 평균 조회 | 평균 좋아요 | 평균 댓글 |
